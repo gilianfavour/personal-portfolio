@@ -6,11 +6,10 @@ import myprofphotoImage from '../Assets/myprofphoto.png';
 
 function Hero() {
   const jobTitles = [
-    'Software Engineer',
+    'Full-Stack Developer',
     'Flutter Mobile Developer',
     'ERPNext & Frappe Developer',
-    'Full Stack Developer',
-    'AI Solutions Builder',
+    'Software Engineer',
   ];
 
   return (
@@ -48,24 +47,14 @@ function Hero() {
             </span>
           </h2>
           <p className="hero-subtitle">
-            Building scalable web, Flutter mobile applications, ERPNext enterprise systems and AI-powered solutions that solve real-world problems.
+            Building scalable web applications, Flutter mobile apps, and ERPNext enterprise systems that solve real-world problems.
           </p>
-
-          <motion.div
-            className="hero-currently"
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1.2, duration: 0.5 }}
-          >
-            <span className="currently-dot"></span>
-            Currently building <strong>Farmer's Companion</strong> — an AI-powered multilingual farming assistant for African smallholder farmers
-          </motion.div>
 
           <motion.div
             className="hero-buttons d-flex gap-3 mt-4"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1.5, duration: 0.5 }}
+            transition={{ delay: 1.2, duration: 0.5 }}
           >
             <motion.a
               href="#projects"
@@ -101,9 +90,9 @@ function Hero() {
             className="hero-tech-row"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 2, duration: 0.6 }}
+            transition={{ delay: 1.7, duration: 0.6 }}
           >
-            {['Flutter', 'ERPNext', 'Frappe', 'React', 'Django', 'Laravel', 'Next.js', 'OpenAI'].map((t) => (
+            {['Flutter', 'ERPNext', 'Frappe', 'React', 'Django', 'Laravel', 'Next.js'].map((t) => (
               <span key={t} className="hero-tech-badge">{t}</span>
             ))}
           </motion.div>

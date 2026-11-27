@@ -8,7 +8,6 @@ import {
   SiPython, SiPhp,
   SiPostgresql, SiMysql, SiSqlite,
   SiGit, SiGithub, SiDocker, SiPostman, SiFigma,
-  SiOpenai,
 } from 'react-icons/si';
 import { FaCogs, FaLayerGroup } from 'react-icons/fa';
 
@@ -63,9 +62,8 @@ const skillGroups = [
     ],
   },
   {
-    label: 'AI & Tools',
+    label: 'Tools',
     skills: [
-      { name: 'OpenAI', icon: <SiOpenai color="#000" size={30} /> },
       { name: 'Git', icon: <SiGit color="#f05032" size={30} /> },
       { name: 'GitHub', icon: <SiGithub color="#171515" size={30} /> },
       { name: 'Docker', icon: <SiDocker color="#2496ed" size={30} /> },

@@ -1,46 +1,45 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { MdOutlineWeb, MdOutlineSettingsEthernet, MdOutlinePhoneAndroid, MdOutlineSatelliteAlt, MdOutlineBusinessCenter } from 'react-icons/md';
-import { TbBrain } from 'react-icons/tb';
-import AboutImage from '../Assets/new_about.png';
+import React from "react";
+import { motion } from "framer-motion";
+import {
+  MdOutlineWeb,
+  MdOutlineSettingsEthernet,
+  MdOutlinePhoneAndroid,
+  MdOutlineBusinessCenter,
+  MdOutlineDesignServices,
+} from "react-icons/md";
+import AboutImage from "../Assets/new_about.png";
 
 const services = [
   {
     icon: MdOutlinePhoneAndroid,
-    title: 'Mobile Development',
-    desc: 'Hands-on cross-platform mobile application development and maintenance using Flutter for Android and iOS.',
+    title: "Mobile Development",
+    desc: "Cross-platform mobile application development and maintenance using Flutter and Dart for Android and iOS.",
   },
   {
     icon: MdOutlineBusinessCenter,
-    title: 'ERPNext & Frappe Systems',
-    desc: 'Custom Frappe apps, DocTypes, Python server scripts, workflows, module customization, and REST API integrations.',
+    title: "ERPNext & Frappe Systems",
+    desc: "Custom Frappe apps, DocTypes, Python server scripts, workflows, module customisation, and REST API integrations.",
   },
   {
     icon: MdOutlineWeb,
-    title: 'Web Development',
-    desc: 'Modern websites and web applications using React, Next.js, Laravel and Django.',
+    title: "Web Development",
+    desc: "Modern websites and web applications using React, Next.js, TypeScript, and Tailwind CSS.",
   },
   {
     icon: MdOutlineSettingsEthernet,
-    title: 'Backend Development',
-    desc: 'REST APIs, authentication, databases, business logic and integrations.',
+    title: "Backend Development",
+    desc: "REST APIs, authentication, role-based access control, databases, and business logic using Laravel and Django.",
   },
   {
-    icon: TbBrain,
-    title: 'AI Integration',
-    desc: 'Chatbots, voice assistants, OpenAI integrations, document intelligence and language translation.',
-  },
-  {
-    icon: MdOutlineSatelliteAlt,
-    title: 'USSD / 2G Solutions',
-    desc: 'Offline-first applications accessible to users on feature phones with no internet.',
+    icon: MdOutlineDesignServices,
+    title: "UI/UX Design",
+    desc: "Responsive, accessible interface design using Figma, Tailwind CSS, and Bootstrap — from wireframes to production.",
   },
 ];
 
 function About() {
   return (
     <section id="about" className="about-section">
-
       {/* Top inverted wave divider */}
       <motion.div
         className="about-divider"
@@ -53,7 +52,7 @@ function About() {
           preserveAspectRatio="none"
           xmlns="http://www.w3.org/2000/svg"
           className="wave-svg"
-          style={{ transform: 'rotate(180deg)' }}
+          style={{ transform: "rotate(180deg)" }}
         >
           <path
             fill="#b497bd"
@@ -74,14 +73,23 @@ function About() {
         >
           <h2 className="section-title">About Me</h2>
           <p>
-            I'm a Full Stack Software Developer based in Uganda with hands-on experience building modern web
-            applications, mobile apps, AI-powered systems and enterprise ERP management platforms.
+            I'm a Full-Stack Software Engineer and Mobile Developer based in
+            Kampala, Uganda, with hands-on experience building modern web
+            applications, cross-platform mobile apps, and enterprise ERP
+            management platforms.
           </p>
           <p>
-            Working at <strong>TECHWISE SOLUTIONS</strong> as a Junior Flutter Developer and ERP Specialist, I work hands-on in building and maintaining mobile applications and customizing enterprise platforms with <strong>ERPNext & Frappe</strong>, alongside <strong>Laravel, Django, React, and Next.js</strong>.
+            I recently worked at <strong>TECHWISE SOLUTIONS</strong> (Aug – Oct
+            2026) as a Junior Flutter Developer and ERPNext Engineer, building
+            and maintaining mobile applications and customising enterprise
+            platforms with <strong>ERPNext & Frappe</strong>, alongside{" "}
+            <strong>Laravel, Django, React, and Next.js</strong>.
           </p>
           <p>
-            My passion lies in solving real-world business and societal challenges using practical technology — from enterprise-grade ERP workflows to lightweight USSD systems that reach users on feature phones.
+            My focus is on delivering practical, well-engineered solutions —
+            from enterprise-grade ERP workflows and REST API backends to
+            responsive frontends and Flutter mobile apps that work in the real
+            world.
           </p>
 
           <div className="about-stats">
@@ -94,7 +102,7 @@ function About() {
               <span className="stat-label">Technologies</span>
             </div>
             <div className="stat-item">
-              <span className="stat-number">3+</span>
+              <span className="stat-number">5+</span>
               <span className="stat-label">Real Clients</span>
             </div>
           </div>
@@ -131,7 +139,10 @@ function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              whileHover={{ y: -6, boxShadow: '0 12px 30px rgba(180,151,189,0.3)' }}
+              whileHover={{
+                y: -6,
+                boxShadow: "0 12px 30px rgba(180,151,189,0.3)",
+              }}
             >
               <div className="service-icon">
                 <s.icon size={28} color="#b497bd" />
@@ -142,7 +153,6 @@ function About() {
           ))}
         </div>
       </div>
-
     </section>
   );
 }

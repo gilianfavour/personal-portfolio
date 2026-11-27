@@ -9,6 +9,8 @@ import Agora from '../Assets/agora.jpeg';
 import Presto from '../Assets/presto.jpeg';
 import ApiImage from '../Assets/api.PNG';
 import KendallKitchen from '../Assets/kendall-kitchen.jpg';
+import NutriBlend from '../Assets/nutriblend.png';
+import UAIAImage from '../Assets/uaia.png';
 
 const projects = [
   {
@@ -18,12 +20,13 @@ const projects = [
       "Full-stack food ordering platform, corporate employee feeding portal, catering reservation system, and kitchen administrative management platform built with Next.js, Laravel REST API, and Filament v5.",
     problem: "Kendall Kitchen faced operational bottlenecks due to manual phone/walk-in orders, corporate meal tracking overhead, and tedious end-of-day financial reconciliation.",
     solution: "Architected a decoupled client-server web app using Next.js (TypeScript, Tailwind CSS) for customer ordering, powered by a Laravel REST API backend with Filament v5 admin dashboard for real-time stock control and financial reconciliation.",
-    outcome: "Modernized kitchen operations with seamless online menu ordering, automated corporate feeding session tracking, and real-time administrative reconciliation. Live at kendallkitchen.com.",
+    outcome: "Modernized kitchen operations with seamless online menu ordering, automated corporate feeding session tracking, and real-time administrative reconciliation.",
     image: KendallKitchen,
     url: 'https://kendallkitchen.com/',
     techStack: ['Next.js', 'Laravel', 'TypeScript', 'Tailwind CSS', 'Filament v5', 'MySQL', 'REST API'],
     tags: ['Web', 'Backend', 'UI/UX'],
     featured: true,
+    type: 'Internship',
   },
   {
     id: 2,
@@ -43,15 +46,15 @@ const projects = [
     id: 3,
     title: "Farmer's Companion",
     description:
-      "An AI-powered multilingual farming assistant that works through smartphones, voice and USSD. Helps smallholder farmers access localized agricultural advice, weather, pest diagnosis and market prices — even without a smartphone.",
-    problem: 'Smallholder farmers lack access to reliable agricultural information because most digital platforms require smartphones and English literacy.',
-    solution: 'Designed an AI-powered multilingual farming assistant that works through smartphones, voice and USSD to provide localized agricultural advice.',
-    outcome: 'Prototype supporting multilingual farming assistance, offline accessibility via feature phones and voice interaction.',
+      "A concept for a multilingual farming assistance platform designed to help smallholder farmers access agricultural advice, crop and pest information, and market prices — including USSD and voice accessibility for feature phone users.",
+    problem: 'Smallholder farmers in West Nile, Uganda lack access to reliable agricultural information, as most digital platforms require smartphones and English literacy.',
+    solution: 'Designed a multilingual farming assistant concept covering smartphones, voice, and USSD to provide localised agricultural information.',
+    outcome: 'Concept and early prototype exploring multilingual farming assistance and feature-phone accessibility.',
     image: FarmersCompanion,
     url: '#',
-    techStack: ['Next.js', 'Django', 'Flutter', 'OpenAI', 'PostgreSQL', 'USSD'],
-    tags: ['AI', 'Mobile', 'Web', 'USSD'],
-    featured: true,
+    techStack: ['Next.js', 'Django', 'Flutter', 'PostgreSQL', 'USSD'],
+    tags: ['Mobile', 'Web'],
+    featured: false,
   },
   {
     id: 4,
@@ -85,13 +88,13 @@ const projects = [
     id: 6,
     title: 'Barolls Restaurant Website',
     description:
-      'A fully functional fast food website for Barolls Arua Limited with online ordering, delivery integration and an admin panel. Built with React frontend and Python Flask backend.',
+      'A fully functional fast food website for Barolls Arua Limited with online ordering, delivery integration and an admin panel. Built with React (Bootstrap) frontend and Python Flask, SQLAlchemy, MySQL backend.',
     problem: 'The restaurant had no online presence and was losing customers who preferred ordering digitally.',
     solution: 'Built a full-stack restaurant website with real-time ordering, delivery tracking and kitchen admin panel.',
     outcome: 'Live production website serving customers in Arua with online orders.',
     image: Barolls,
     url: 'https://www.barollsltd.com/',
-    techStack: ['React', 'Node.js', 'Bootstrap', 'Python (Flask)', 'MySQL'],
+    techStack: ['React', 'Flask', 'SQLAlchemy', 'Bootstrap', 'MySQL'],
     tags: ['Web', 'Backend'],
     featured: false,
   },
@@ -104,13 +107,41 @@ const projects = [
     solution: 'Designed and built a responsive, product-focused corporate website from Figma wireframes to production.',
     outcome: 'Delivered a modern, responsive corporate website aligned to brand identity.',
     image: Presto,
-    url: '#',
+    url: 'https://prestotech.vercel.app/',
     techStack: ['Next.js', 'Figma', 'Tailwind CSS'],
     tags: ['Web', 'UI/UX'],
     featured: false,
   },
   {
     id: 8,
+    title: 'NutriBlend Haven',
+    description:
+      'An e-commerce platform for wellness and beauty products in Uganda — built as an entity under Rasmus Pharmaceuticals. Supports retail and wholesale ordering, mobile money payments, and product delivery.',
+    problem: 'Rasmus Pharmaceuticals needed a digital storefront for their NutriBlend Haven brand to reach retail and wholesale customers online.',
+    solution: 'Collaborated with a development team to build an e-commerce platform with product browsing, cart, mobile money payments, and wholesale registration.',
+    outcome: 'Live platform serving wellness and beauty customers across Uganda with retail and wholesale capabilities.',
+    image: NutriBlend,
+    url: 'https://www.rasmuspharmaceuticals.com/',
+    techStack: ['Web Development', 'E-Commerce', 'Collaborative'],
+    tags: ['Web'],
+    featured: false,
+  },
+  {
+    id: 9,
+    title: 'UAIA — Uganda Assessment for Impact',
+    description:
+      'Contributed to the development of the Uganda Assessment for Impact Assessment (UAIA) organisation\'s online presence and digital platform.',
+    problem: 'The organisation needed a digital platform to support its online presence.',
+    solution: 'Contributed to the development of the organisation\'s website.',
+    outcome: 'Live platform supporting the organisation\'s digital operations.',
+    image: UAIAImage,
+    url: 'https://uaia.org.ug/',
+    techStack: ['Web Development', 'Collaborative'],
+    tags: ['Web'],
+    featured: false,
+  },
+  {
+    id: 10,
     title: 'Portfolio Website',
     description:
       'This portfolio — showcasing skills, projects and experience with smooth Framer Motion animations, skill badges and project case studies.',
@@ -125,7 +156,7 @@ const projects = [
   },
 ];
 
-const allTags = ['All', 'Mobile', 'ERP & Enterprise', 'Backend', 'Web', 'AI', 'UI/UX', 'USSD'];
+const allTags = ['All', 'Mobile', 'ERP & Enterprise', 'Backend', 'Web', 'UI/UX', 'USSD'];
 
 function Projects() {
   const [activeTag, setActiveTag] = useState('All');
@@ -177,7 +208,7 @@ function Projects() {
 
       <div className="row g-4">
         <AnimatePresence>
-          {filtered.map(({ id, title, description, image, url, techStack, featured, problem, solution, outcome }) => (
+          {filtered.map(({ id, title, description, image, url, techStack, featured, type, problem, solution, outcome }) => (
             <motion.div
               key={id}
               className="col-md-6 col-lg-4"
@@ -194,14 +225,30 @@ function Projects() {
                     Featured
                   </div>
                 )}
+                {type && (
+                  <div className="type-badge" style={{
+                    position: 'absolute', top: featured ? '2.2rem' : '0.6rem', right: '0.6rem',
+                    background: 'rgba(126,94,143,0.15)', color: '#7e5e8f',
+                    fontSize: '0.7rem', fontWeight: '600', padding: '3px 8px',
+                    borderRadius: '20px', letterSpacing: '0.03em',
+                  }}>
+                    {type}
+                  </div>
+                )}
 
                 <div
                   className="project-image"
-                  style={{
-                    backgroundImage: `url(${image})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                  }}
+                  style={
+                    image
+                      ? {
+                          backgroundImage: `url(${image})`,
+                          backgroundSize: 'cover',
+                          backgroundPosition: 'center',
+                        }
+                      : {
+                          background: 'linear-gradient(135deg, #7e5e8f 0%, #b497bd 100%)',
+                        }
+                  }
                 />
 
                 <div className="project-body">

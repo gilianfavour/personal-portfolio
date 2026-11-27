@@ -8,7 +8,7 @@ const experiences = [
     role: "Full Stack Software Engineer",
     company: "Kendall Kitchen (Official Platform)",
     period: "2026",
-    type: "Client's Project",
+    type: "Internship",
     points: [
       "Architected and built a decoupled full-stack online food ordering, corporate feeding subscription, and catering reservation system",
       "Engineered responsive customer frontend using Next.js, TypeScript, React, and Tailwind CSS with real-time menu browsing and checkout",
@@ -22,17 +22,17 @@ const experiences = [
     id: 2,
     role: "Junior Flutter Developer & ERPNext Engineer",
     company: "TECHWISE SOLUTIONS",
-    period: "2026 – Present",
+    period: "Aug 2026 – Oct 2026",
     type: "Full-Time",
     points: [
-      "Worked hands-on in building, feature expansion, and continuous maintenance of cross-platform Flutter mobile applications",
-      "Developed, customized, and maintained ERPNext & Frappe framework modules, building custom DocTypes, Python server scripts, workflows, and webhooks",
-      "Created custom Frappe REST APIs to seamlessly integrate ERPNext backend data with mobile apps and third-party systems",
-      "Collaborated closely with cross-functional teams to debug, optimize, and maintain live enterprise production software",
+      "Contributed to the development, enhancement, and maintenance of cross-platform mobile applications using Flutter and Dart",
+      "Engineered and customised ERPNext and Frappe Framework modules to support enterprise business processes",
+      "Developed custom DocTypes, Python server scripts, workflows, and webhooks to extend existing ERP functionality",
+      "Integrated ERPNext backend services with Flutter mobile applications through REST APIs",
+      "Collaborated with technical teams to troubleshoot, optimise, and deliver integrated enterprise software solutions",
     ],
     tags: ["Flutter", "ERPNext", "Frappe", "Dart", "Python", "REST API", "MySQL"],
     color: "#7e5e8f",
-    current: true,
   },
   {
     id: 3,
@@ -53,13 +53,13 @@ const experiences = [
     id: 4,
     role: "Full Stack Developer",
     company: "SACCO Management System",
-    period: "2024",
+    period: "2026",
     type: "Freelance",
     points: [
-      "Built a Laravel backend powering loan management, member registration and savings tracking",
-      "Developed a Flutter mobile app for member self-service access",
-      "Designed admin dashboard with role-based access and reporting",
-      "Integrated automated loan calculation and approval workflows",
+      "Developed a Laravel backend supporting loan management, member registration, savings tracking, and financial reporting",
+      "Built a cross-platform Flutter mobile application to provide SACCO members with access to financial services",
+      "Integrated mobile application functionality with backend services to support member self-service operations",
+      "Designed admin dashboard with role-based access control and reporting",
     ],
     tags: ["Laravel", "Flutter", "MySQL", "REST API"],
     color: "#9b7daa",
@@ -68,17 +68,16 @@ const experiences = [
     id: 5,
     role: "Founder & Software Engineer",
     company: "Farmer's Companion",
-    period: "2026 – Present",
+    period: "2026",
     type: "Personal Project",
     points: [
-      "Designing an AI-powered multilingual farming assistant for African smallholder farmers",
-      "Integrating USSD to reach farmers on 2G feature phones with no internet",
-      "Building voice interface for farmers who cannot read",
-      "Implementing pest diagnosis, weather alerts and market prices via OpenAI APIs",
+      "Conceptualised an AI-powered agricultural assistance solution to provide smallholder farmers with accessible agricultural information",
+      "Explored multilingual support, crop and pest information, and agricultural market price access",
+      "Incorporated USSD and voice-based accessibility concepts to extend reach to farmers on basic mobile phones",
+      "Developed the concept around addressing agricultural information accessibility challenges in West Nile, Uganda",
     ],
     tags: ["Next.js", "Django", "Flutter", "OpenAI", "USSD", "PostgreSQL"],
     color: "#7e5e8f",
-    current: true,
   },
   {
     id: 6,
@@ -98,15 +97,42 @@ const experiences = [
     id: 7,
     role: "Full Stack Developer",
     company: "Barolls Arua Limited",
-    period: "2023",
+    period: "2025",
     type: "Freelance",
     points: [
-      "Built the company's restaurant website with React frontend and Flask backend",
-      "Integrated online ordering and delivery management",
+      "Built the company's restaurant website with a React (Bootstrap) frontend and Flask, SQLAlchemy, and MySQL backend",
+      "Integrated online food ordering and delivery management functionality",
       "Deployed to production — currently live at barollsltd.com",
     ],
-    tags: ["React", "Flask", "MySQL", "Bootstrap"],
+    tags: ["React", "Flask", "SQLAlchemy", "MySQL", "Bootstrap"],
     color: "#b497bd",
+  },
+  {
+    id: 8,
+    role: "Web Developer",
+    company: "Rasmus Pharmaceuticals",
+    period: "2026",
+    type: "Collaborative",
+    points: [
+      "Collaborated with other developers in building and developing the company's online platform",
+      "Contributed to a production corporate website serving the pharmaceutical company's digital presence",
+    ],
+    tags: ["Web", "Collaborative Development"],
+    color: "#c4a5d0",
+    website: "https://www.rasmuspharmaceuticals.com/",
+  },
+  {
+    id: 9,
+    role: "Web Developer",
+    company: "Uganda Assessment for Impact Assessment (UAIA)",
+    period: "2026",
+    type: "Collaborative",
+    points: [
+      "Contributed to the development of the organisation's online presence and digital platform",
+    ],
+    tags: ["Web"],
+    color: "#9b7daa",
+    website: "https://uaia.org.ug/",
   },
 ];
 
@@ -162,6 +188,17 @@ function Experience() {
                   <span key={tag} className="timeline-tag">{tag}</span>
                 ))}
               </div>
+              {exp.website && (
+                <a
+                  href={exp.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="timeline-website-link"
+                  style={{ display: 'inline-block', marginTop: '0.6rem', fontSize: '0.82rem', color: '#7e5e8f', textDecoration: 'underline' }}
+                >
+                  Visit Website →
+                </a>
+              )}
             </div>
           </motion.div>
         ))}
